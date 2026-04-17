@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>3-Address Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>3-Address Code Generator (Compiler Design)</h2>
+
+<h3>Test Cases</h3>
+
+<table border="1" style="margin:auto; width:80%; text-align:center;">
+    <tr>
+        <th>Test Case</th>
+        <th>Input</th>
+        <th>Expected Output</th>
+        <th>Purpose</th>
+    </tr>
+
+    <tr>
+        <td>TC1</td>
+        <td>a+b*c</td>
+        <td>abc*+</td>
+        <td>Operator precedence</td>
+    </tr>
+
+    <tr>
+        <td>TC2</td>
+        <td>(a+b)*c</td>
+        <td>ab+c*</td>
+        <td>Parentheses handling</td>
+    </tr>
+
+    <tr>
+        <td>TC3</td>
+        <td>a+b</td>
+        <td>ab+</td>
+        <td>Simple expression</td>
+    </tr>
+
+    <tr>
+        <td>TC4</td>
+        <td>a+b@c</td>
+        <td>Invalid Expression</td>
+        <td>Invalid input handling</td>
+    </tr>
+</table>
+
+<input type="text" id="infix" placeholder="Enter expression (e.g. a+b*c)">
+<br>
+
+<button onclick="process()">Generate</button>
+<button onclick="runTests()">Run Automated Tests</button>
+
+<div id="output"></div>
+<div id="testOutput"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
